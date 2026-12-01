@@ -50,6 +50,9 @@ The dataset contains sales transaction records with information about orders, cu
 - DAX
 - Data Visualization
 - Data Analysis
+## Explanation Video:
+
+https://drive.google.com/file/d/1PqphK4r3yCnS4xl1c7TkVjon5gQK6x4V/view?usp=drive_link
 
 ## 📊 Dashboard Features
 - **Sales Analysis:** Monitor overall sales performance.
